@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "It works on my machine because the demo only works if you click once, and the client double-clicked it at 9:03 in front of everyone."
+LINE = "It works on my machine because the demo only works if you click once, and the client double-clicked it at 9:03 in front of the investors."
 
 
 def main() -> None:
