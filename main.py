@@ -1,16 +1,17 @@
-#!/usr/bin/env python3
-"""Write a one-line 'it works on my machine' excuse to /output/entry.txt."""
-
 import os
 
-LINE = "It works on my machine because the demo only works if you click once, and the client double-clicked it at 9:03 in front of the investors."
+EXCUSE = (
+    "It works on my machine because Rudi, our night dispatcher, "
+    "pointed 14 warehouse scanners at my laptop at 2 a.m., and now "
+    "closing the lid deadlocks shipments, so I can never reboot or go home."
+)
 
 
-def main() -> None:
-    os.makedirs("/output", mode=0o755, exist_ok=True)
+def main():
+    os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE + "\n")
+        f.write(EXCUSE + "\n")
     os.chmod(path, 0o644)
 
 
