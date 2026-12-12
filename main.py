@@ -1,17 +1,13 @@
 import os
 
-EXCUSE = (
-    "It works on my machine because Rudi, our night dispatcher, "
-    "pointed 14 warehouse scanners at my laptop at 2 a.m., and now "
-    "closing the lid deadlocks shipments, so I can never reboot or go home."
-)
+ENTRY = "it works on my machine because the password reset link boomerangs to localhost, so at 7:04 locked-out Priya clicked it and landed on her own laptop"
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(EXCUSE + "\n")
+        f.write(ENTRY + "\n")
     os.chmod(path, 0o644)
 
 
